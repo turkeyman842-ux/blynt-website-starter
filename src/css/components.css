@@ -1,0 +1,50 @@
+/* Header and navigation: works without JavaScript; JS adds the .js class for the mobile menu. */
+.site-header { border-bottom: 1px solid #d5d9de; background: var(--color-bg); }
+.header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space); padding-top: 0.75rem; padding-bottom: 0.75rem; }
+.brand { display: inline-block; min-height: 44px; line-height: 44px; font-weight: 700; font-size: 1.15rem; color: var(--color-text); text-decoration: none; }
+.nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 1rem; }
+.nav a { color: var(--color-text); text-decoration: none; padding: 0 0.5rem; min-height: 44px; line-height: 44px; display: inline-block; }
+.nav a[aria-current="page"] { font-weight: 700; text-decoration: underline; text-underline-offset: 0.3em; }
+.nav-toggle { display: none; }
+
+.js .nav-toggle { display: inline-block; background: transparent; color: var(--color-text); border: 2px solid var(--color-text); border-radius: var(--radius); padding: 0.5rem 0.9rem; font: inherit; cursor: pointer; }
+.js .nav { display: none; width: 100%; }
+.js .nav.is-open { display: block; }
+.js .nav ul { flex-direction: column; gap: 0; }
+@media (min-width: 48em) {
+  .js .nav-toggle { display: none; }
+  .js .nav { display: block; width: auto; }
+  .js .nav ul { flex-direction: row; gap: 1rem; }
+}
+
+/* Layout sections */
+.hero { padding: 3rem 0; background: var(--color-bg-alt); }
+.section { padding: 2.5rem 0; }
+.section-alt { background: var(--color-bg-alt); }
+
+/* Buttons and calls to action */
+.button { display: inline-block; background: var(--color-primary); color: var(--color-primary-text); text-decoration: none; font: inherit; font-weight: 600; padding: 0.75rem 1.5rem; border: 0; border-radius: var(--radius); cursor: pointer; min-height: 44px; }
+.button:hover { filter: brightness(0.92); }
+.button[disabled] { opacity: 0.7; cursor: not-allowed; }
+
+/* Forms */
+.field { margin-bottom: var(--space); }
+.field label { display: block; font-weight: 600; margin-bottom: 0.35rem; }
+.field .req { font-weight: 400; color: var(--color-muted); }
+.field input, .field textarea, .field select { width: 100%; font: inherit; padding: 0.65rem 0.75rem; border: 2px solid #6b7280; border-radius: var(--radius); background: var(--color-bg); color: var(--color-text); min-height: 44px; }
+.field input[aria-invalid="true"], .field textarea[aria-invalid="true"] { border-color: var(--color-error); }
+.field-error { color: var(--color-error); font-weight: 600; margin: 0.35rem 0 0; }
+.form-errors:not(:empty) { border: 2px solid var(--color-error); border-radius: var(--radius); padding: var(--space); margin-bottom: var(--space); }
+.form-errors h2 { font-size: 1.1rem; color: var(--color-error); }
+.form-errors ul { margin: 0; padding-left: 1.25rem; }
+.form-errors a { color: var(--color-error); }
+
+/* Fallback contact details shown with the form */
+.fallback { margin-top: 2rem; padding: var(--space); border: 2px solid #d5d9de; border-radius: var(--radius); }
+.fallback h2 { font-size: 1.15rem; }
+.fallback a { display: inline-block; min-height: 44px; line-height: 44px; }
+
+/* Footer */
+.site-footer { border-top: 1px solid #d5d9de; padding: 2rem 0; margin-top: 2rem; background: var(--color-bg); }
+.site-footer p { margin-bottom: 0.5rem; }
+.site-footer a { display: inline-block; min-height: 44px; line-height: 44px; }

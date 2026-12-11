@@ -1,0 +1,9 @@
+{
+  "customerId": "C000",
+  "siteUrl": "https://example.com",
+  "domain": "example.com",
+  "pages": ["/", "/contact.html"],
+  "forms": [{ "page": "/contact.html", "name": "contact" }],
+  "agreement": { "status": "inactive", "reviewDate": "2000-01-01" },
+  "thresholds": { "slowMs": 3000, "timeoutMs": 10000, "certWarnDays": 21, "certCriticalDays": 7, "domainWarnDays": 45, "domainCriticalDays": 14 }
+}

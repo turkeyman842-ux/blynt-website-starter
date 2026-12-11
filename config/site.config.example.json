@@ -1,0 +1,12 @@
+{
+  "siteName": "Example Local Business",
+  "tagline": "A short, accurate one-line summary of what the business does.",
+  "description": "Two or three plain sentences about the business, its services and where it works. Replace with customer-approved text.",
+  "siteUrl": "https://example.com",
+  "phone": "",
+  "email": "hello@example.com",
+  "address": "",
+  "hours": "",
+  "serviceAreas": [],
+  "social": []
+}

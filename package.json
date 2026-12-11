@@ -1,0 +1,14 @@
+{
+  "name": "blynt-website-starter",
+  "version": "0.2.3",
+  "private": true,
+  "type": "module",
+  "description": "Dependency-free starter for Blynt customer websites. Copy per customer; never put customer data or secrets here.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "node --test",
+    "verify": "node --test && node scripts/build.mjs && node scripts/check.mjs"
+  }
+}

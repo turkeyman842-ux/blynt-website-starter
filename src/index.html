@@ -1,0 +1,37 @@
+<!--page
+title: {{siteName}}
+description: {{description}}
+robots: index, follow
+-->
+<!doctype html>
+<html lang="en">
+<head>
+<!--include:head-->
+{{jsonLdScript}}
+</head>
+<body>
+<!--include:header-->
+<main id="main">
+  <section class="hero">
+    <div class="container">
+      <h1>{{siteName}}</h1>
+      <p class="lead">{{tagline}}</p>
+      <p><a class="button" href="/contact.html">Contact us</a></p>
+    </div>
+  </section>
+  <section class="section">
+    <div class="container">
+      <h2>About</h2>
+      <p>{{description}}</p>
+    </div>
+  </section>
+  <section class="section section-alt" data-placeholder>
+    <div class="container">
+      <h2>Services</h2>
+      <p>Replace this section with the customer's real, verified services. The strict check fails the build while this marker remains.</p>
+    </div>
+  </section>
+</main>
+<!--include:footer-->
+</body>
+</html>
